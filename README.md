@@ -19,6 +19,9 @@ Based in Durham, North Carolina · [LinkedIn](https://www.linkedin.com/in/jai-do
 ### [FortiGate Security Lab](https://github.com/jaidosajh/fortigate-security-lab)
 A documented two-site firewall lab with VLAN segmentation, least-privilege policies, IPsec VPN templates, a Python policy auditor, and synthetic-log triage. Includes a traffic matrix, build and validation guides, tests, and CI. **Configuration templates are still awaiting live-device validation.**
 
+### [Active Directory Security & Detection Lab](https://github.com/jaidosajh/active-directory-security-lab)
+An isolated AD lab blueprint with read-only identity inventory, WEF/Sysmon setup guidance, Sigma examples, synthetic event triage, an investigation case study, and Microsoft Sentinel KQL examples. **Windows-host and Sentinel validation are still pending.**
+
 ### [SysAdmin Security Toolkit](https://github.com/jaidosajh/sysadmin-security-toolkit)
 A collection of defensive tools for Windows and Linux administration, with synthetic examples, tests, and documentation for security operations and routine systems checks.
 
