@@ -1,12 +1,13 @@
 # Portfolio roadmap
 
-Existing repositories: FortiGate security lab, Active Directory security lab and SysAdmin security toolkit. Prioritize live validation over repository count.
+Existing repositories: FortiGate security lab, Active Directory security lab, SysAdmin security toolkit and Security Tooling & OSINT Automation Lab. Prioritize live validation over repository count.
 
 | Project | Status | Next milestone |
 |---|---|---|
 | FortiGate | Templates and offline tools | Validate on licensed isolated appliances |
 | Active Directory | Blueprint and offline tools | Validate WEF, Sysmon and Sentinel |
 | SysAdmin toolkit | Documented tools | Record authorized platform-specific results |
+| Security tooling and OSINT | Offline modules published | Validate Restic and Ghidra; plan authorized API integrations |
 | SOC incident response | Proposed | Build synthetic incident timeline and test triage |
 | Azure cloud security | Proposed | Validate least privilege in a dedicated sandbox |
 | Vulnerability management | Proposed | Compare synthetic before/after remediation reports |
