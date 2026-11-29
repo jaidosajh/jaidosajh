@@ -1,3 +1,5 @@
+![Jai Dosajh — Cybersecurity and Systems Administration](assets/banner.svg)
+
 # Jai Dosajh
 
 ### Cybersecurity Analyst | Security-Focused Systems Administrator
@@ -6,6 +8,12 @@ I secure and support Windows and Linux environments, with hands-on experience in
 
 Based in Durham, North Carolina · [LinkedIn](https://www.linkedin.com/in/jai-dosajh-7434b3137) · [Email](mailto:jaidosajh@gmail.com)
 
+## Career highlights
+
+| Impact | Credentials | Portfolio |
+| --- | --- | --- |
+| ~30% reduction in critical vulnerabilities (professional experience) | 3 certifications listed | 3 public security projects |
+
 ## What I work on
 
 - **Security operations:** NIST-based incident response, threat detection, log analysis, vulnerability management, endpoint protection, and hardening
@@ -13,6 +21,17 @@ Based in Durham, North Carolina · [LinkedIn](https://www.linkedin.com/in/jai-do
 - **Systems administration:** Windows Server, Linux, Active Directory, Group Policy, DNS, DHCP, Microsoft 365, and Google Workspace
 - **Virtualization and resilience:** Hyper-V, Proxmox, VM provisioning, resource management, backup, and recovery
 - **Automation:** Python, PowerShell, Bash, and Rewst
+
+## Technical stack
+
+**Security & networking**  
+![Fortinet](https://img.shields.io/badge/Fortinet-334155?style=flat-square) ![Tenable Nessus](https://img.shields.io/badge/Tenable%20Nessus-334155?style=flat-square) ![Incident Response](https://img.shields.io/badge/Incident%20Response-334155?style=flat-square) ![VLANs](https://img.shields.io/badge/VLANs-334155?style=flat-square) ![VPN](https://img.shields.io/badge/VPN-334155?style=flat-square)
+
+**Infrastructure**  
+![Windows Server](https://img.shields.io/badge/Windows%20Server-1e40af?style=flat-square) ![Linux](https://img.shields.io/badge/Linux-1e40af?style=flat-square) ![Active Directory](https://img.shields.io/badge/Active%20Directory-1e40af?style=flat-square) ![Microsoft 365](https://img.shields.io/badge/Microsoft%20365-1e40af?style=flat-square) ![Hyper-V](https://img.shields.io/badge/Hyper--V-1e40af?style=flat-square) ![Proxmox](https://img.shields.io/badge/Proxmox-1e40af?style=flat-square)
+
+**Automation**  
+![Python](https://img.shields.io/badge/Python-0369a1?style=flat-square) ![PowerShell](https://img.shields.io/badge/PowerShell-0369a1?style=flat-square) ![Bash](https://img.shields.io/badge/Bash-0369a1?style=flat-square) ![Rewst](https://img.shields.io/badge/Rewst-0369a1?style=flat-square) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-0369a1?style=flat-square)
 
 ## Featured projects
 
@@ -24,6 +43,22 @@ An isolated AD lab blueprint with read-only identity inventory, WEF/Sysmon setup
 
 ### [SysAdmin Security Toolkit](https://github.com/jaidosajh/sysadmin-security-toolkit)
 A collection of defensive tools for Windows and Linux administration, with synthetic examples, tests, and documentation for security operations and routine systems checks.
+
+## Integrated lab architecture
+
+A proposed isolated virtual security environment connecting network segmentation, identity services and centralized event collection. **Design only — not yet deployed.**
+
+```mermaid
+flowchart TD
+  F[FortiGate lab firewall] --> U[VLAN 10 - Endpoints]
+  F --> S[VLAN 20 - AD and DNS]
+  F --> G[VLAN 30 - Guest]
+  F --> M[VLAN 99 - Management and collector]
+  U -->|Event forwarding| M
+  S -->|Event forwarding| M
+```
+
+[Architecture and acceptance criteria](docs/lab-architecture.md) · [Portfolio roadmap](docs/portfolio-roadmap.md)
 
 ## Experience
 
@@ -48,11 +83,23 @@ A collection of defensive tools for Windows and Linux administration, with synth
 - **Fortinet FortiGate 7.4 Administrator** — January 2025
 - **NinjaOne Certified Technician | MSP** — July 2024
 
+Credential verification links will be added once the individual public credential URLs and validity are confirmed.
+
+## Technical case studies
+
+[Identity detection, network policy review and vulnerability remediation](docs/case-studies.md) — synthetic investigations and proposed validation work.
+
 ## Education
 
 - **M.S., Information Technology and Project Management** — Indiana Wesleyan University, 2025–2026
 - **M.S., Information Technology and Cyber Security** — Minnesota State University, Mankato, 2021–2024
 - **B.Tech, Information Technology** — Manipal University Jaipur, 2015–2019
+
+## GitHub activity
+
+[View public repositories](https://github.com/jaidosajh?tab=repositories) · [View contribution activity](https://github.com/jaidosajh)
+
+[![GitHub public stats](https://github-readme-stats.vercel.app/api?username=jaidosajh&show_icons=true&hide_rank=true&theme=transparent)](https://github.com/jaidosajh)
 
 ---
 
