@@ -12,7 +12,7 @@ Based in Durham, North Carolina · [LinkedIn](https://www.linkedin.com/in/jai-do
 
 | Impact | Credentials | Portfolio |
 | --- | --- | --- |
-| ~30% reduction in critical vulnerabilities (professional experience) | 3 certifications listed | 3 public security projects |
+| ~30% reduction in critical vulnerabilities (professional experience) | 3 certifications listed | 4 public security projects |
 
 ## What I work on
 
@@ -43,6 +43,9 @@ An isolated AD lab blueprint with read-only identity inventory, WEF/Sysmon setup
 
 ### [SysAdmin Security Toolkit](https://github.com/jaidosajh/sysadmin-security-toolkit)
 A collection of defensive tools for Windows and Linux administration, with synthetic examples, tests, and documentation for security operations and routine systems checks.
+
+### [Security Tooling & OSINT Automation Lab](https://github.com/jaidosajh/security-tooling-lab)
+A modular defensive tooling portfolio featuring Restic encrypted backup and recovery drills, Ghidra headless static analysis of a self-authored C program, and Python-based offline OSINT indicator correlation. Includes synthetic fixtures, tests, documentation and CI. **Live Restic and Ghidra validation remains pending; live OSINT collection is not implemented.**
 
 ## Integrated lab architecture
 
